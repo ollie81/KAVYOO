@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kavyoo-video"
+version = "0.1.0"
+description = "KAVYOO from-scratch video frame prediction research prototype"
+requires-python = ">=3.10"
+dependencies = [
+  "torch>=2.2",
+  "numpy>=1.26",
+  "Pillow>=10.0",
+  "imageio>=2.34",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
